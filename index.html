@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlazeDEX</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>BlazeDEX</h1>
+      <p>Explore every Pokémon with data from the PokéAPI. Search, browse, and view complete stats, abilities, moves, and sprites.</p>
+    </div>
+    <div class="hero-search">
+      <input id="searchInput" type="search" placeholder="Search by name or number..." aria-label="Search Pokémon" />
+      <button id="searchButton">Search</button>
+    </div>
+  </header>
+
+  <main class="main-grid">
+    <section class="panel panel-large" aria-labelledby="detailsTitle">
+      <h2 id="detailsTitle">Pokémon Details</h2>
+      <div id="details" class="details-panel">
+        <div class="loader" id="loader">Loading Pokémon data…</div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="allPokemonTitle">
+      <div class="panel-header">
+        <h2 id="allPokemonTitle">All Pokémon</h2>
+        <span id="pokemonCount" class="badge"></span>
+      </div>
+      <div id="pokemonList" class="pokemon-list"></div>
+      <button id="loadMore" class="load-more">Load more</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with PokéAPI · Static site ready for Cloudflare Pages</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
